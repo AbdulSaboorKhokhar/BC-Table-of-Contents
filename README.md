@@ -8,7 +8,7 @@ A table of contents for WordPress that shows real reading time for every section
 [![Live Demo](https://img.shields.io/badge/Live%20Demo-Try%20every%20design-7c3aed)](http://www.brooklynclick.com/wordpress-plugins/BC-TOC-guidelines.html)
 [![Version](https://img.shields.io/badge/Version-1.0.3-16a34a)](https://wordpress.org/plugins/brooklyn-click-table-of-contents/)
 
-![Brooklyn Click Table of Contents](assets/banner-1544x500.png)
+![Brooklyn Click Table of Contents](banner-1544x500.png)
 
 ## Try it live
 
